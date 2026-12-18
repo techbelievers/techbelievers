@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="500" height="230" viewBox="0 0 500 230" role="img" aria-label="TechBelievers.com: 128 free browser tools, daily tech jobs, guides and interview kits. No sign-up.">
+<defs>
+  <linearGradient id="b-techbelievers" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#22d3ee"/><stop offset="1" stop-color="#8b5cf6"/></linearGradient>
+  <linearGradient id="bg-techbelievers" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#111827"/><stop offset="1" stop-color="#0b0f19"/></linearGradient>
+  <linearGradient id="shine-techbelievers" x1="0" x2="1"><stop offset="0" stop-color="#fff" stop-opacity="0"/><stop offset=".5" stop-color="#fff" stop-opacity=".07"/><stop offset="1" stop-color="#fff" stop-opacity="0"/></linearGradient>
+  <radialGradient id="g-techbelievers" cx="1" cy="0" r="1"><stop offset="0" stop-color="#8b5cf6" stop-opacity=".28"/><stop offset="1" stop-color="#8b5cf6" stop-opacity="0"/></radialGradient>
+  <clipPath id="c-techbelievers"><rect width="500" height="230" rx="16"/></clipPath>
+</defs>
+<g clip-path="url(#c-techbelievers)">
+  <rect width="500" height="230" fill="url(#bg-techbelievers)"/><rect width="500" height="230" fill="url(#g-techbelievers)"/>
+  <rect width="500" height="4" fill="url(#b-techbelievers)"/>
+  <rect x="-260" y="0" width="200" height="230" fill="url(#shine-techbelievers)" transform="skewX(-20)">
+    <animate attributeName="x" values="-260;-260;700" keyTimes="0;.6;1" dur="7s" repeatCount="indefinite"/></rect>
+  <circle cx="52" cy="58" r="24" fill="url(#b-techbelievers)" fill-opacity=".18" stroke="url(#b-techbelievers)"/>
+  <text x="52" y="66" text-anchor="middle" font-size="22">🌐</text>
+  <text x="90" y="52" font-family="'Segoe UI', Ubuntu, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="12" font-weight="600" letter-spacing="2" fill="#22d3ee">CURRENTLY BUILDING</text>
+  <text x="90" y="80" font-family="'Segoe UI', Ubuntu, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="26" font-weight="700" fill="#f0f6fc">TechBelievers.com</text>
+  <text x="470" y="52" text-anchor="end" font-family="'Segoe UI', Ubuntu, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="20" fill="#8b949e">↗</text>
+  <text x="28" y="124" font-family="'Segoe UI', Ubuntu, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="16" fill="#8b949e">128 free browser tools, daily tech jobs,</text><text x="28" y="148" font-family="'Segoe UI', Ubuntu, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="16" fill="#8b949e">guides and interview kits. No sign-up.</text>
+  <rect x="28" y="178" width="82" height="28" rx="14" fill="#22d3ee" fill-opacity=".12" stroke="#22d3ee" stroke-opacity=".5"/><text x="69" y="197" text-anchor="middle" font-family="'Segoe UI', Ubuntu, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="14" fill="#e6edf3">Laravel</text><rect x="118" y="178" width="50" height="28" rx="14" fill="#22d3ee" fill-opacity=".12" stroke="#22d3ee" stroke-opacity=".5"/><text x="143" y="197" text-anchor="middle" font-family="'Segoe UI', Ubuntu, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="14" fill="#e6edf3">SEO</text><rect x="176" y="178" width="50" height="28" rx="14" fill="#22d3ee" fill-opacity=".12" stroke="#22d3ee" stroke-opacity=".5"/><text x="201" y="197" text-anchor="middle" font-family="'Segoe UI', Ubuntu, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="14" fill="#e6edf3">Web</text>
+</g>
+<rect x=".75" y=".75" width="498.5" height="228.5" rx="16" fill="none" stroke="url(#b-techbelievers)" stroke-opacity=".6" stroke-width="1.5"/>
+</svg>

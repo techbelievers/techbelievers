@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="500" height="230" viewBox="0 0 500 230" role="img" aria-label="silentquotes: Android app to discover and share quotes, images and thoughts.">
+<defs>
+  <linearGradient id="b-silentquotes" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#f472b6"/><stop offset="1" stop-color="#a855f7"/></linearGradient>
+  <linearGradient id="bg-silentquotes" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#111827"/><stop offset="1" stop-color="#0b0f19"/></linearGradient>
+  <linearGradient id="shine-silentquotes" x1="0" x2="1"><stop offset="0" stop-color="#fff" stop-opacity="0"/><stop offset=".5" stop-color="#fff" stop-opacity=".07"/><stop offset="1" stop-color="#fff" stop-opacity="0"/></linearGradient>
+  <radialGradient id="g-silentquotes" cx="1" cy="0" r="1"><stop offset="0" stop-color="#a855f7" stop-opacity=".28"/><stop offset="1" stop-color="#a855f7" stop-opacity="0"/></radialGradient>
+  <clipPath id="c-silentquotes"><rect width="500" height="230" rx="16"/></clipPath>
+</defs>
+<g clip-path="url(#c-silentquotes)">
+  <rect width="500" height="230" fill="url(#bg-silentquotes)"/><rect width="500" height="230" fill="url(#g-silentquotes)"/>
+  <rect width="500" height="4" fill="url(#b-silentquotes)"/>
+  <rect x="-260" y="0" width="200" height="230" fill="url(#shine-silentquotes)" transform="skewX(-20)">
+    <animate attributeName="x" values="-260;-260;700" keyTimes="0;.6;1" dur="7s" repeatCount="indefinite"/></rect>
+  <circle cx="52" cy="58" r="24" fill="url(#b-silentquotes)" fill-opacity=".18" stroke="url(#b-silentquotes)"/>
+  <text x="52" y="66" text-anchor="middle" font-size="22">💬</text>
+  <text x="90" y="52" font-family="'Segoe UI', Ubuntu, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="12" font-weight="600" letter-spacing="2" fill="#f472b6">ANDROID APP</text>
+  <text x="90" y="80" font-family="'Segoe UI', Ubuntu, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="26" font-weight="700" fill="#f0f6fc">silentquotes</text>
+  <text x="470" y="52" text-anchor="end" font-family="'Segoe UI', Ubuntu, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="20" fill="#8b949e">↗</text>
+  <text x="28" y="124" font-family="'Segoe UI', Ubuntu, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="16" fill="#8b949e">Android app to discover and share</text><text x="28" y="148" font-family="'Segoe UI', Ubuntu, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="16" fill="#8b949e">quotes, images and thoughts.</text>
+  <rect x="28" y="178" width="58" height="28" rx="14" fill="#f472b6" fill-opacity=".12" stroke="#f472b6" stroke-opacity=".5"/><text x="57" y="197" text-anchor="middle" font-family="'Segoe UI', Ubuntu, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="14" fill="#e6edf3">Java</text><rect x="94" y="178" width="82" height="28" rx="14" fill="#f472b6" fill-opacity=".12" stroke="#f472b6" stroke-opacity=".5"/><text x="135" y="197" text-anchor="middle" font-family="'Segoe UI', Ubuntu, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="14" fill="#e6edf3">Android</text>
+</g>
+<rect x=".75" y=".75" width="498.5" height="228.5" rx="16" fill="none" stroke="url(#b-silentquotes)" stroke-opacity=".6" stroke-width="1.5"/>
+</svg>

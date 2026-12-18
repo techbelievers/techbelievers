@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="140" viewBox="0 0 1200 140" role="img" aria-label="Thanks for stopping by">
+<defs><linearGradient id="fw" x1="0" x2="1"><stop offset="0" stop-color="#22d3ee"/><stop offset=".5" stop-color="#8b5cf6"/><stop offset="1" stop-color="#e879f9"/></linearGradient>
+<clipPath id="fc"><rect width="1200" height="140" rx="14"/></clipPath></defs>
+<g clip-path="url(#fc)">
+  <path d="M0 70 Q 150 52 300 70 Q 450 88 600 70 Q 750 52 900 70 Q 1050 88 1200 70 Q 1350 52 1500 70 Q 1650 88 1800 70 Q 1950 52 2100 70 Q 2250 88 2400 70 V 140 H 0 Z" fill="url(#fw)" fill-opacity="0.25"><animateTransform attributeName="transform" type="translate" values="0 0;-600 0" dur="9s" repeatCount="indefinite"/></path>
+  <path d="M0 84 Q 150 70 300 84 Q 450 98 600 84 Q 750 70 900 84 Q 1050 98 1200 84 Q 1350 70 1500 84 Q 1650 98 1800 84 Q 1950 70 2100 84 Q 2250 98 2400 84 V 140 H 0 Z" fill="url(#fw)" fill-opacity="0.35"><animateTransform attributeName="transform" type="translate" values="-600 0;0 0" dur="13s" repeatCount="indefinite"/></path>
+  <path d="M0 98 Q 150 88 300 98 Q 450 108 600 98 Q 750 88 900 98 Q 1050 108 1200 98 Q 1350 88 1500 98 Q 1650 108 1800 98 Q 1950 88 2100 98 Q 2250 108 2400 98 V 140 H 0 Z" fill="#0d1117" fill-opacity="0.9"><animateTransform attributeName="transform" type="translate" values="0 0;-600 0" dur="7s" repeatCount="indefinite"/></path>
+  <text x="600" y="128" text-anchor="middle" font-family="'Segoe UI', Ubuntu, 'Helvetica Neue', Helvetica, Arial, sans-serif" font-size="16" letter-spacing="1.5" fill="#c9d1d9">thanks for stopping by  ·  techbelievers.com</text>
+</g>
+</svg>
