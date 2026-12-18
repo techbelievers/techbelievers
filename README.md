@@ -13,15 +13,35 @@
 
 ---
 
-### 🚀 Currently building: [India Utils](https://github.com/techbelievers/india-utils)
+### 🚀 Currently building: [TechBelievers.com](https://www.techbelievers.com)
 
-One toolkit that Indian apps keep rewriting: **GSTIN (with the GSTN check digit), PAN, IFSC, UPI, mobile, PIN code and vehicle-number validation**, plus **lakh/crore formatting and number-to-words**. It ships for both ecosystems from a single set of shared test vectors.
+A free tech hub for developers, students and job seekers in India. No sign-up and no paywall on the tools.
+
+<p>
+  <img src="https://img.shields.io/badge/Free%20tools-120%2B-0A66C2?style=flat-square" alt="120+ free tools"/>
+  <img src="https://img.shields.io/badge/Monthly%20users-60K%2B-2ea44f?style=flat-square" alt="60K+ monthly users"/>
+  <img src="https://img.shields.io/badge/Sign--up-not%20needed-6e7681?style=flat-square" alt="No sign-up"/>
+</p>
+
+| | What's there |
+| --- | --- |
+| 🧰 **[Tools](https://www.techbelievers.com)** | 120+ browser tools across text, image, developer, SEO, design, conversion and calculators: word counter, image compressor, URL decoder, SSL checker, meta tags analyzer and more |
+| 💼 **Jobs** | Hand-picked tech openings and off-campus drives, plus a daily WhatsApp channel for freshers |
+| 📝 **Blog** | Practical guides on tools, AI and search, including voice typing in English, Hindi and Marathi |
+| 📦 **Store** | Interview kits (Java, SQL), resume templates and AI prompt packs |
+
+> **Missing a tool?** [Request it on the site](https://www.techbelievers.com). The most-asked ones get built first.
+
+---
+
+### 🧩 Open source: [India Utils](https://github.com/techbelievers/india-utils)
+
+Validation and formatting for Indian data: **GSTIN (with the GSTN check digit), PAN, IFSC, UPI, mobile, PIN code and vehicle numbers**, plus **lakh/crore formatting and number-to-words**. One library for TypeScript and Java/Spring Boot, tested against the same shared test vectors.
 
 <p>
   <a href="https://www.npmjs.com/package/@techbelievers/india-utils"><img src="https://img.shields.io/npm/v/@techbelievers/india-utils?label=npm&logo=npm&color=CB3837" alt="npm"/></a>
   <a href="https://central.sonatype.com/artifact/io.github.techbelievers/india-utils"><img src="https://img.shields.io/maven-central/v/io.github.techbelievers/india-utils?label=Maven%20Central&logo=apachemaven&color=C71A36" alt="Maven Central"/></a>
   <a href="https://github.com/techbelievers/india-utils/actions/workflows/ci.yml"><img src="https://github.com/techbelievers/india-utils/actions/workflows/ci.yml/badge.svg" alt="CI"/></a>
-  <a href="https://github.com/techbelievers/india-utils/stargazers"><img src="https://img.shields.io/github/stars/techbelievers/india-utils?style=flat&logo=github" alt="Stars"/></a>
   <a href="https://github.com/techbelievers/india-utils/labels/good%20first%20issue"><img src="https://img.shields.io/github/issues/techbelievers/india-utils/good%20first%20issue?color=7057ff&label=good%20first%20issues" alt="Good first issues"/></a>
 </p>
 
@@ -31,13 +51,7 @@ formatRupees(1234567.5);          // '₹12,34,567.50'
 numberToWords(1250000);           // 'twelve lakh fifty thousand'
 ```
 
-```java
-public record SupplierRequest(@ValidGstin String gstin, @ValidPan String pan, @ValidUpiId String upi) {}
-```
-
-- 📦 Published on **npm** (TypeScript, ESM + CJS, zero dependencies) and **Maven Central** (Java 17+ core + **Spring Boot starter** with Bean Validation annotations)
-- 🧪 470+ tests, with the **same test vectors run by Vitest and JUnit**, so the two implementations can't drift apart
-- 🤝 **Contributors welcome.** New validators (Aadhaar/Verhoeff, CIN, TAN), Hindi and Marathi number-to-words, examples. See the [good first issues](https://github.com/techbelievers/india-utils/labels/good%20first%20issue).
+🤝 Contributors welcome: see the [good first issues](https://github.com/techbelievers/india-utils/labels/good%20first%20issue).
 
 ---
 
@@ -49,6 +63,7 @@ public record SupplierRequest(@ValidGstin String gstin, @ValidPan String pan, @V
 <img src="https://img.shields.io/badge/Maven-C71A36?style=flat-square&logo=apachemaven&logoColor=white" alt="Maven"/>
 <img src="https://img.shields.io/badge/JUnit%205-25A162?style=flat-square&logo=junit5&logoColor=white" alt="JUnit 5"/>
 <img src="https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white" alt="Node.js"/>
+<img src="https://img.shields.io/badge/Laravel-FF2D20?style=flat-square&logo=laravel&logoColor=white" alt="Laravel"/>
 
 **Frontend**<br/>
 <img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white" alt="TypeScript"/>
@@ -67,17 +82,17 @@ public record SupplierRequest(@ValidGstin String gstin, @ValidPan String pan, @V
 
 | Project | What it is | Stack |
 | --- | --- | --- |
+| [**TechBelievers.com**](https://www.techbelievers.com) | Free tech tools, jobs, guides and interview kits | Web · Laravel |
 | [**india-utils**](https://github.com/techbelievers/india-utils) | Validation and formatting for Indian data, on npm and Maven Central | TypeScript · Java · Spring Boot |
 | [**silentquotes**](https://github.com/techbelievers/silentquotes) | Android app to discover and share quotes, images and thoughts | Java · Android |
 | [**AsiaCountries**](https://github.com/techbelievers/AsiaCountries) | Offline-first country data from a REST API using the Room persistence library | Java · Android · Room |
-| [**techbelievers.com**](https://www.techbelievers.com) | Free online tools website | Web |
 
 ---
 
 ### 🌱 Right now
 
-- Growing **India Utils** and welcoming first-time open-source contributors (Hacktoberfest / GSSoC friendly)
-- Writing clean, tested **Spring Boot** services and **React + TypeScript** front ends
-- Happy to talk about **Java backends, developer tooling and Indian fintech/GST formats**
+- Building **[TechBelievers.com](https://www.techbelievers.com)**: shipping new free tools every week and growing the jobs feed for freshers
+- Maintaining **India Utils** and welcoming first-time open-source contributors (Hacktoberfest / GSSoC friendly)
+- Happy to talk about **Java backends, web tools, SEO and developer careers in India**
 
-<p align="center"><i>If India Utils saves you a regex, a ⭐ on the repo helps others find it.</i></p>
+<p align="center"><i>Need a tool that doesn't exist yet? Tell me, there's a good chance I'll build it.</i></p>
